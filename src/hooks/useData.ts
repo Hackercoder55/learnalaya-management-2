@@ -352,7 +352,7 @@ export function useUpdateClass() {
 export function useSaveAttendance() {
   const queryClient = useQueryClient();
   return useMutation({
-    mutationFn: async ({ records, date, classId }: { records: any[], date: string, classId: string }) => {
+    mutationFn: async ({ records }: { records: any[], date: string, classId: string }) => {
       // Upsert the records
       const { data, error } = await supabase.from('attendance').upsert(records, { 
         onConflict: 'student_id,class_id,attendance_date' 

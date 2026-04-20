@@ -179,7 +179,7 @@ export default function StudentReportModal({ isOpen, onClose, student }: Student
                         <Tooltip 
                           contentStyle={{ backgroundColor: '#171717', borderColor: '#262626', borderRadius: '8px' }}
                           labelStyle={{ color: '#a3a3a3', marginBottom: '4px' }}
-                          formatter={(value: number) => [`${value}%`, 'Score']}
+                          formatter={(value: any) => [`${value}%`, 'Score']}
                         />
                         <Line 
                           type="monotone" 

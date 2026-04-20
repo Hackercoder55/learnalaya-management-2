@@ -4,7 +4,7 @@ import { useClasses, useStudents, useTeachers } from '../../hooks/useData';
 import { useAuth } from '../../contexts/AuthContext';
 import TeacherSetScheduleModal from '../modals/TeacherSetScheduleModal';
 import AddLeaveModal from '../modals/AddLeaveModal';
-import { formatSchedule, formatTime, DAYS } from '../SchedulePicker';
+import { formatTime, DAYS } from '../SchedulePicker';
 
 // Get today's key e.g. 'mon', 'tue', etc.
 const DAY_KEYS = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'];

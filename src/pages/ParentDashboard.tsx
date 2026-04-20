@@ -13,7 +13,7 @@ import { format } from 'date-fns';
 import { formatSchedule } from '../components/SchedulePicker';
 
 export default function ParentDashboard() {
-  const { user } = useAuth();
+  const {  } = useAuth();
   const { data: children, isLoading: isLoadingChildren } = useParentChildren();
   const [selectedChildId, setSelectedChildId] = useState<string | null>(null);
 

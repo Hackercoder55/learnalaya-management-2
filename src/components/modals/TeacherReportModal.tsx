@@ -18,7 +18,6 @@ export default function TeacherReportModal({ isOpen, onClose, teacher }: Teacher
 
   // Process class load
   const assignedClasses = classes?.filter(c => c.teacher_id === teacher.id) || [];
-  const totalStudents = assignedClasses.reduce((acc, cls) => acc + ((cls as any).students?.length || 0), 0);
 
   // Process leave stats (Basic representation)
   // For a real app, this would calculate working days in a month vs leaves taken.

@@ -6,7 +6,7 @@ import { useClasses, useAttendance, useSaveAttendance } from '../hooks/useData';
 
 export default function Attendance() {
   const { role } = useAuth();
-  const [date, setDate] = useState<Date>(new Date());
+  const [date] = useState<Date>(new Date());
   const [selectedClassId, setSelectedClassId] = useState<string>('');
   const [searchTerm, setSearchTerm] = useState('');
   const [localAttendance, setLocalAttendance] = useState<any[]>([]);
